@@ -8,3 +8,6 @@ Visit https://www.katacoda.com/justdoit to view the profile and interactive scen
 Visit https://www.katacoda.com/docs to learn more about creating Katacoda scenarios
 
 For examples, visit https://github.com/katacoda/scenario-example
+
+### Repository Notes
+This repository contains sample Katacoda scenario content for quick testing and iteration.
